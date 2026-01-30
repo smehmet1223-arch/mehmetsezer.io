@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mehmet Sezer — Kişisel Portföy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">Mehmet Sezer</a>
+        <nav class="nav">
+          <a href="#about">Hakkımda</a>
+          <a href="#projects">Projeler</a>
+          <a href="#contact">İletişim</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>Merhaba, ben Mehmet Sezer</h1>
+            <p>Elektrik Mühendisiyim ve aynı zamanda yazılım geliştirme yapıyorum. Donanım ve gömülü sistemlerden web geliştirmeye kadar geniş bir yelpazede projeler üretiyorum.</p>
+            <div class="hero-actions">
+              <a class="btn" href="#projects">Projelerimi Gör</a>
+              <a class="btn btn-outline" href="#contact">İletişime Geç</a>
+            </div>
+          </div>
+          <div class="hero-avatar">
+            <img src="electronic-engineering.jpg" alt="Mehmet Sezer" class="avatar-img">
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>Hakkımda</h2>
+          <p>Ben Mehmet Sezer — Elektrik Mühendisi. Elektronik tasarım, gömülü yazılım ve endüstriyel otomasyon alanlarında çalıştım; ayrıca web uygulamaları geliştiriyorum. Çözümlerimi hem donanım hem yazılım perspektifiyle tasarlamayı tercih ediyorum.</p>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Projeler</h2>
+          <div class="grid">
+            <article class="card">
+              <h3>Proje 1</h3>
+              <p>Kısa proje açıklaması — teknoloji yığını ve amaç.</p>
+              <p class="muted">HTML / CSS / JS</p>
+            </article>
+            <article class="card">
+              <h3>Proje 2</h3>
+              <p>Kısa proje açıklaması — GitHub bağlantısı eklenebilir.</p>
+              <p class="muted">React / Node</p>
+            </article>
+            <article class="card">
+              <h3>Proje 3</h3>
+              <p>Kısa proje açıklaması — demo veya canlı link verilebilir.</p>
+              <p class="muted">Full-stack</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <h2>İletişim</h2>
+          <p>Benimle iletişime geçmek için aşağıdaki formu kullanabilirsiniz. (Bu örnek sadece ön yüz doğrulaması içerir.)</p>
+          <form id="contactForm" class="contact-form">
+            <label>
+              İsim
+              <input type="text" name="name" id="name" required />
+            </label>
+            <label>
+              E-posta
+              <input type="email" name="email" id="email" required />
+            </label>
+            <label>
+              Mesaj
+              <textarea name="message" id="message" rows="5" required></textarea>
+            </label>
+            <div class="form-actions">
+              <button type="submit" class="btn">Gönder</button>
+            </div>
+            <div id="formMessage" class="form-message" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Mehmet Sezer — Tüm hakları saklıdır.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
